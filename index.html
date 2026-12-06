@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <title>Frontend Mentor | Ping coming soon page</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="ping-page">
+
+        <!-- Header -->
+        <header class="ping-header">
+
+            <a href="#" class="ping-logo" aria-label="PING home">
+                <img src="./images/logo.svg" alt="PING">
+            </a>
+
+        </header>
+
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+
+            <h1>
+                <span>We are launching</span> soon!
+            </h1>
+
+            <p class="subtitle">
+                Subscribe and get notified
+            </p>
+
+
+            <!-- Email Form -->
+            <form class="notify-form" novalidate>
+
+                <div class="input-wrapper">
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email address..."
+                        aria-label="Your email address"
+                        required
+                    >
+
+                    <span class="error-text" role="alert">
+                        Please provide a valid email address
+                    </span>
+
+                </div>
+
+
+                <button type="submit" class="notify-btn">
+                    Notify Me
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Dashboard Preview -->
+        <section class="preview-section" aria-label="Dashboard preview">
+
+            <img
+                src="./images/illustration-dashboard.png"
+                alt="PING dashboard preview"
+                class="dashboard-img"
+            >
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="ping-footer">
+
+            <!-- Social Icons -->
+            <div class="social-row">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <p class="copyright">
+                &copy; Copyright Ping. All rights reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Frontend Mentor Attribution -->
+    <footer class="attribution">
+
+        Challenge by
+
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">
+            Frontend Mentor
+        </a>.
+
+        Coded by
+
+        <a href="#">
+            Noor Ahashan khan
+        </a>.
+
+    </footer>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+:root {
+  --blue-500: hsl(223, 87%, 63%);
+  --blue-400: hsl(223, 87%, 72%);
+  --blue-200: hsl(223, 100%, 88%);
+  --red-400: hsl(354, 100%, 66%);
+  --gray-400: hsl(0, 0%, 59%);
+  --blue-950: hsl(209, 33%, 12%);
+  --white: hsl(0, 0%, 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Libre Franklin', sans-serif;
+  background-color: var(--white);
+  color: var(--blue-950);
+  font-size: 20px;
+  min-height: 100vh;
+}
+
+.ping-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem 3rem;
+  text-align: center;
+}
+
+/* Logo */
+.ping-logo {
+  display: inline-block;
+  margin-bottom: 2.5rem;
+}
+
+.ping-logo img {
+  height: 30px;
+  width: auto;
+  display: block;
+}
+
+/* Heading & Subtitle */
+.hero-section h1 {
+  font-size: 2.6rem;
+  font-weight: 300;
+  color: var(--gray-400);
+  line-height: 1.25;
+  margin-bottom: 0.9rem;
+}
+
+.hero-section h1 span {
+  font-weight: 700;
+  color: var(--blue-950);
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--blue-950);
+  margin-bottom: 2.2rem;
+}
+
+/* Form */
+.notify-form {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  max-width: 635px;
+  margin: 0 auto 4.5rem;
+}
+
+.input-wrapper {
+  flex: 1;
+  text-align: left;
+}
+
+.input-wrapper input {
+  width: 100%;
+  height: 54px;
+  padding: 0 1.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--blue-200);
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--blue-950);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input-wrapper input::placeholder {
+  color: var(--blue-200);
+}
+
+.input-wrapper input:focus {
+  border-color: var(--blue-500);
+}
+
+/* Error State (Desktop & Mobile) */
+.input-wrapper.invalid input {
+  border-color: var(--red-400);
+}
+
+.error-text {
+  display: none;
+  margin-top: 0.45rem;
+  padding-left: 1.75rem;
+  font-size: 0.72rem;
+  font-style: italic;
+  color: var(--red-400);
+}
+
+.input-wrapper.invalid .error-text {
+  display: block;
+}
+
+/* Button & Hover State */
+.notify-btn {
+  height: 54px;
+  padding: 0 3.25rem;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--blue-500);
+  color: var(--white);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 18px rgba(76, 123, 243, 0.25);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.notify-btn:hover {
+  background-color: var(--blue-400);
+}
+
+.notify-btn:active {
+  transform: translateY(1px);
+}
+
+/* Dashboard Illustration */
+.preview-section {
+  margin-bottom: 4.5rem;
+}
+
+.dashboard-img {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+/* Footer & Social Icons */
+.ping-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.social-row {
+  display: flex;
+  gap: 0.85rem;
+}
+
+.social-row a {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--blue-200);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--blue-500);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.social-row a:hover {
+  background-color: var(--blue-500);
+  border-color: var(--blue-500);
+  color: var(--white);
+}
+
+.copyright {
+  font-size: 0.72rem;
+  color: var(--gray-400);
+}
+
+/* Attribution Footer */
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  color: var(--gray-400);
+  padding: 0 1rem 1.5rem;
+}
+
+.attribution a {
+  color: var(--blue-500);
+}
+
+/* Mobile Responsive (375px & below) */
+@media (max-width: 640px) {
+  .ping-page {
+    padding-top: 5rem;
+  }
+
+  .ping-logo img {
+    height: 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.45rem;
+  }
+
+  .subtitle {
+    font-size: 0.82rem;
+    margin-bottom: 2rem;
+  }
+
+  .notify-form {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 4rem;
+  }
+
+  .input-wrapper input,
+  .notify-btn {
+    width: 100%;
+    height: 42px;
+    font-size: 0.8rem;
+  }
+
+  .error-text {
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .preview-section {
+    margin-bottom: 6.5rem;
+  }
+}
